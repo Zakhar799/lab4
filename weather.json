@@ -1,0 +1,4 @@
+[
+  {"MinTemp":8,"MaxTemp":24.3,"Rainfall":0,"Evaporation":3.4,"Sunshine":"6.3","WindGustDir":"NW","WindGustSpeed":"30","WindDir9am":"SW","WindDir3pm":"NW","WindSpeed9am":"6","WindSpeed3pm":"20","Humidity9am":"68","Humidity3pm":"29","Pressure9am":1019.7,"Pressure3pm":1015,"Cloud9am":"7","Cloud3pm":"7","Temp9am":14.4,"Temp3pm":23.6,"RainToday":"No","RISK_MM":3.6,"RainTomorrow":"Yes"},
+  {"MinTemp":14,"MaxTemp":26.9,"Rainfall":3.6,"Evaporation":4.4,"Sunshine":"9.7","WindGustDir":"ENE","WindGustSpeed":"39","WindDir9am":"E","WindDir3pm":"W","WindSpeed9am":"4","WindSpeed3pm":"17","Humidity9am":"80","Humidity3pm":"36","Pressure9am":1012.4,"Pressure3pm":1008.4,"Cloud9am":"5","Cloud3pm":"3","Temp9am":17.5,"Temp3pm":25.7,"RainToday":"Yes","RISK_MM":3.6,"RainTomorrow":"Yes"}
+]
